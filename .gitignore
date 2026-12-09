@@ -1,6 +1,7 @@
 /build/
 /.private/
 *.apk
+!/fdroid/repo/*.apk
 *.idsig
 *.p12
 *.jks

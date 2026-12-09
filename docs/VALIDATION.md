@@ -19,4 +19,4 @@
 6. Switch to a manual pickup, then share a new Maps place. Pickup should reset to current GPS and the new destination should import.
 7. Retry the previously failing Maps link. If it fails, record the exact HTTP/error message. A 404 should remain an error rather than guessing coordinates.
 
-No Android emulator or physical device was available for visual and end-to-end validation of this release. Earlier route handoff and split-screen behavior were tested by the author on their phone. Those results do not substitute for the new feature checks above.
+The author installed the released 0.14 build on a Samsung foldable on 2026-12-09 and used the saved-place dialog and the split-screen launch. No other device has been tested.

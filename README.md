@@ -8,7 +8,16 @@ A small personal utility built around one recurring frustration: comparing rides
 
 ## Try it
 
-Build the APK using the instructions below. A prepared 0.14 APK exists, but a GitHub Release has not yet been published. There is no hosted service or account to create.
+Install the APK in either of two ways. There is no hosted service or account to create.
+
+- **Download:** take `RideCompare-0.14.apk` from the [latest release](https://github.com/doriru89/ride-compare/releases/latest).
+- **F-Droid client (gets updates):** in F-Droid, open Settings → Repositories → add this address:
+
+  ```text
+  https://raw.githubusercontent.com/doriru89/ride-compare/main/fdroid/repo?fingerprint=5E4737A9FBCDA51D548337260F7598DE0E28F0A546E7CA58CCD092DEDCCE6DAB
+  ```
+
+Or build it yourself with the instructions below.
 
 1. In Google Maps, open a place and share it to **Ride Compare**.
 2. The shared place fills the destination. Pickup defaults to your current location each time you share a new place.
@@ -25,7 +34,7 @@ Tap **常用地址 → 添加地址**, search for an address, select its result,
 ## Requirements and limitations
 
 - Android 12L / API 32 or newer. Both Uber and Lyft must be installed to compare them.
-- Designed for Samsung foldables. Earlier builds were tested by the author on a Fold; the 0.14 saved-place dialog still needs device validation.
+- Designed for Samsung foldables. 0.14, including the saved-place dialog, was used by the author on a Samsung foldable on 2026-12-09.
 - Android and the ride apps control split-screen behavior. Start from Ride Compare in full screen; some devices require manual split screen. Phones without suitable multi-window support can open each ride app separately from the menu.
 - This app passes coordinates to the ride apps. It does **not** fetch, scrape, calculate or guarantee fares, and does not book rides.
 - Google Maps short links require internet access. Some links return intermittent HTTP 404s. A short-link 404 gets one retry; persistent failures remain visible and are not treated as resolved. The underlying intermittent failure has not been reproduced reliably.
@@ -74,4 +83,4 @@ See [privacy](docs/PRIVACY.md), [validation](docs/VALIDATION.md), and [release s
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Uber, Lyft and Google Maps are trademarks of their owners; this project is not affiliated with them. The repository is not yet prepared for the official F-Droid repository, which also requires a build review and a submission.
+MIT, see [LICENSE](LICENSE). Uber, Lyft and Google Maps are trademarks of their owners; this project is not affiliated with them. This repository serves its own F-Droid repo (`fdroid/repo`); the app has not been submitted to the official F-Droid repository.

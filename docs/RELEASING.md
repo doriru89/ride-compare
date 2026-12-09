@@ -1,8 +1,8 @@
 # Releasing
 
-The source lives at https://github.com/doriru89/ride-compare. No release has been published yet.
+The source lives at https://github.com/doriru89/ride-compare. 0.14 is published as release `v0.14` and in the F-Droid repo under `fdroid/repo`.
 
-1. After device validation, create a Release with tag `v0.14`. While the new features remain unverified on a device, mark it as a pre-release.
+1. After device validation, create a Release with tag `v<version>`. While new features remain unverified on a device, mark it as a pre-release.
 2. Attach `RideCompare-0.14.apk` as a release asset. The automatically generated GitHub source ZIP is not an installable app.
 3. Link the release page for installation:
 
@@ -16,6 +16,8 @@ Keep signing keys private and stable across releases. The new public source arch
 
 ## F-Droid
 
+This repository carries its own F-Droid repo in `fdroid/repo`, served from GitHub. For each release, copy the signed APK into the F-Droid working directory as `repo/com.orz.ridecompare_<versionCode>.apk`, run `fdroid update` there, and copy `repo/` back here. The working directory holds the repo signing key and stays outside this repository.
+
 The official F-Droid repository is not just an APK file host. Its submission process requires a public source repository, a free-software license (MIT qualifies), a build review and compliance with its inclusion policy. No submission has been made.
 
 Official references:
@@ -28,5 +30,5 @@ Official references:
 `RideCompare-0.14.apk` SHA-256:
 
 ```text
-5b2d5497e0bd725e6eabada69ef491ab7d720a6c3ffdb29396d4deff7a9f04a5
+5dd1efc0eb18707b6120c805200e101c9039efa0db2172e58219f4bfa11f76e8
 ```
